@@ -6,7 +6,7 @@ authoritative Attribute Dictionary is abstract -- it cannot be used directly,
 but is best thought of as a *library* that can be used to construct other
 documents.
 
-The eduPerson attributes will be incorporated into the Attribute Dictionary. For now they are in their [own document]{eduperson-entries.adoc)
+The eduPerson attributes  [TAP Attribute Dictionary JSON Representation](json-representation.adoc) will be incorporated into the Attribute Dictionary. For now they are in their [own document]{eduperson-entries.adoc)
 
 The following types of documents are defined as part of the Core Schema library:
 
