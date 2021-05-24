@@ -6,6 +6,8 @@ authoritative Attribute Dictionary is abstract -- it cannot be used directly,
 but is best thought of as a *library* that can be used to construct other
 documents.
 
+The eduPerson attributes will be incorporated into the Attribute Dictionary. For now they are in their [own document]{eduperson-attributes.adoc)
+
 The following types of documents are defined as part of the Core Schema library:
 
 * **Representations**: Mappings of the Core Schema to a specific form, such as
