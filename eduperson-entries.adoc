@@ -32,7 +32,7 @@ type:   string
 ==== eduPersonOrcid
 ORCID iDs are persistent digital identifiers for individual researchers. ORCID iDs are assigned, managed and maintained by the ORCID organization.
 
-plural: Orchids
+plural: Orcids
 
 type:   string
 
