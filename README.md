@@ -1,2 +1,3 @@
 # attribute-dictionary
-TAP Attribute Dictionary
+
+info:See Draft Branch for current working copy of the TAP Attribute Dictionary
