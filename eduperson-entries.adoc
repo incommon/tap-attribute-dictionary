@@ -11,7 +11,7 @@ type:   string (closed enumeration: faculty, student, staff, alum, member, affil
 ==== eduPersonAssurance
 Set of URIs that assert compliance with specific standards for identity assurance.
 
-plural: Assurances
+plural: eduPersonAssurances
 
 type:   string
 
