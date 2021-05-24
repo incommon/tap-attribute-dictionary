@@ -9,11 +9,11 @@ plural: Affiliations
 type:   string (closed enumeration: faculty, student, staff, alum, member, affiliate, employee, library-walk-in)
 
 ==== eduPersonAssurance
-Specifies the person's relationship(s) to the institution in broad categories such as student, faculty, staff, alum, etc.
+Set of URIs that assert compliance with specific standards for identity assurance.
 
 plural: Assurances
 
-type:   string (closed enumeration)
+type:   string
 
 ==== eduPersonEntitlement
 URI (either URN or URL) that indicates a set of rights to specific resources.
