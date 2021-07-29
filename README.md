@@ -2,8 +2,8 @@
 
 The [TAP Attribute Dictionary](attribute-dictionary.adoc) defines a dictionary
 of common attributes used across various components of the TAP portfolio. The
-authoritative Attribute Dictionary is abstract -- it cannot be used directly,
-but is best thought of as a *library* that can be used to construct other
+authoritative text of the Attribute Dictionary is abstract -- it cannot be used directly,
+but is best thought of as a *library* from which to select entries for use in other
 documents.
 
 The eduPerson attributes will be incorporated into the Attribute Dictionary. For now they are in their [own document](eduperson-entries.adoc)
