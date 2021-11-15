@@ -437,7 +437,7 @@ Its equivalent definition in SAML 2.0 has been replaced by a new specification f
 |*Type*         |string
 |===========================================================================
 
-[eduPerson]]UniqueId
+[eduPersonUniqueId]]
 eduPersonUniqueId
 ~~~~~~~~~~~~~~~~~
 A long-lived, non re-assignable, omnidirectional identifier suitable for use as a principal identifier by authentication providers or as a unique external key by applications.
