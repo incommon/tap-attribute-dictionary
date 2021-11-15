@@ -346,7 +346,7 @@ Specifies the person's relationship(s) to the institution in broad categories su
 
 |===========================================================================
 |*Plural*       |affiliations
-|*Type*         |closed enumeration
+|*Type*         |closedEnumeration
 |===========================================================================
 
 [eduPersonAssurance]]
@@ -431,7 +431,7 @@ Each value of this multi-valued attribute represents an ePPN (eduPersonPrincipal
 [eduPersonScopedAffiliation]]
 eduPersonScopedAffiliation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
-Specifies the person's affiliation within a particular security domain in broad categories. The values consist of a left and right component separated by an "@" sign. The left component is one of the values from the eduPersonAffiliation closed enumeration.This right-hand side syntax of eduPersonScopedAffiliation intentionally matches that used for the right-hand side values for eduPersonPrincipalName. The "scope" portion MUST be the administrative domain to which the affiliation applies.
+Specifies the person's affiliation within a particular security domain in broad categories. The values consist of a left and right component separated by an "@" sign. The left component is one of the values from the *eduPersonAffiliation* closed enumeration.This right-hand side syntax of eduPersonScopedAffiliation intentionally matches that used for the right-hand side values for eduPersonPrincipalName. The "scope" portion MUST be the administrative domain to which the affiliation applies.
 |===========================================================================
 |*Plural*       |affiliations
 |*Type*         |string
