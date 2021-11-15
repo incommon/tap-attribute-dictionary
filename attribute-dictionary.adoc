@@ -359,7 +359,7 @@ URI (either URN or URL) that indicates a set of rights to specific resources.
 
 [eduPersonNickname]]
 eduPersonNickname
-~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
 Person's nickname, or the informal name by which they are accustomed to be hailed.
 |===========================================================================
 |*Plural*       |nicknames
@@ -368,7 +368,7 @@ Person's nickname, or the informal name by which they are accustomed to be haile
 
 [eduPersonOrcid]]
 eduPersonOrcid
-~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
 ORCID iDs are persistent digital identifiers for individual researchers. ORCID iDs are assigned, managed and maintained by the ORCID organization.
 |===========================================================================
 |*Plural*       |orcids
@@ -377,7 +377,7 @@ ORCID iDs are persistent digital identifiers for individual researchers. ORCID i
 
 [eduPersonOrgDN]]
 eduPersonOrgDN
-~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
 The distinguished name (DN) of the directory entry representing the institution with which the person is associated (Note: eduPerson defines as single-valued)
 |===========================================================================
 |*Type*         |dn
@@ -385,7 +385,7 @@ The distinguished name (DN) of the directory entry representing the institution 
 
 [eduPersonOrgUnitDN]]
 eduPersonOrgUnitDN
-~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~
 The distinguished name(s) (DN) of the directory entries representing the person's Organizational Unit(s).
 |===========================================================================
 |*Plural*       |orgdns
@@ -411,7 +411,7 @@ A scoped identifier for a person. It should be represented in the form "user@sco
 
 [eduPersonPrincipalNamePrior]]
 eduPersonPrincipalNamePrior
-~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Each value of this multi-valued attribute represents an ePPN (eduPersonPrincipalName) value that was previously associated with the entry. The values MUST NOT include the currently valid ePPN value. There is no implied or assumed order to the values.
 |===========================================================================
 |*Plural*       |eduPersonPrincipalNamesPrior
