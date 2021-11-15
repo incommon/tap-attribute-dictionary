@@ -339,17 +339,119 @@ Specifies the person's relationship(s) to the institution in broad categories su
 |*Type*         |string (closed enumeration: faculty, student, staff, alum, member, affiliate, employee, library-walk-in)
 |===========================================================================
 
-[eduPersonAffiliation]]
-eduPersonAffiliation
+[eduPersonAssurance]]
+eduPersonAssurance
+~~~~~~~~~~~~~~~~~~
+Set of URIs that assert compliance with specific standards for identity assurance.
+|===========================================================================
+|*Plural*       |assurances
+|*Type*         |string
+|===========================================================================
+
+[eduPersonEntitlement]]
+eduPersonEntitlement
 ~~~~~~~~~~~~~~~~~~~~
-Specifies the person's relationship(s) to the institution in broad categories such as student, faculty, staff, alum, etc.
+URI (either URN or URL) that indicates a set of rights to specific resources.
 |===========================================================================
-|*Plural*       |affiliations
-|*Type*         |string (closed enumeration: faculty, student, staff, alum, member, affiliate, employee, library-walk-in)
+|*Plural*       |entitlements
+|*Type*         |string
 |===========================================================================
 
+[eduPersonNickname]]
+eduPersonNickname
+~~~~~~~~~~~~~~~~~~~~
+Person's nickname, or the informal name by which they are accustomed to be hailed.
+|===========================================================================
+|*Plural*       |nicknames
+|*Type*         |string
+|===========================================================================
 
-`
+[eduPersonOrcid]]
+eduPersonOrcid
+~~~~~~~~~~~~~~~~~~~~
+ORCID iDs are persistent digital identifiers for individual researchers. ORCID iDs are assigned, managed and maintained by the ORCID organization.
+|===========================================================================
+|*Plural*       |orcids
+|*Type*         |string
+|===========================================================================
+
+[eduPersonOrgDN]]
+eduPersonOrgDN
+~~~~~~~~~~~~~~~~~~~~
+The distinguished name (DN) of the directory entry representing the institution with which the person is associated (Note: eduPerson defines as single-valued)
+|===========================================================================
+|*Type*         |dn
+|===========================================================================
+
+[eduPersonOrgUnitDN]]
+eduPersonOrgUnitDN
+~~~~~~~~~~~~~~~~~~~~
+The distinguished name(s) (DN) of the directory entries representing the person's Organizational Unit(s).
+|===========================================================================
+|*Plural*       |orgdns
+|*Type*         |dn
+|===========================================================================
+
+[eduPersonPrimaryAffiliation]]
+eduPersonPrimaryAffiliation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Specifies the person's primary relationship(s) to the institution in broad categories such as student, faculty, staff, alum, etc.
+|===========================================================================
+|*Plural*       |nicknames
+|*Type*         |string
+|===========================================================================
+
+[eduPersonPrincipalName]]
+eduPersonPrincipalName
+~~~~~~~~~~~~~~~~~~~~~~
+A scoped identifier for a person. It should be represented in the form "user@scope" where 'user' is a name-based identifier for the person and where the "scope" portion MUST be the administrative domain of the identity system where the identifier was created and assigned.
+|===========================================================================
+|*Type*         |string
+|===========================================================================
+
+[eduPersonPrincipalNamePrior]]
+eduPersonPrincipalNamePrior
+~~~~~~~~~~~~~~~~~~~~
+Each value of this multi-valued attribute represents an ePPN (eduPersonPrincipalName) value that was previously associated with the entry. The values MUST NOT include the currently valid ePPN value. There is no implied or assumed order to the values.
+|===========================================================================
+|*Plural*       |eduPersonPrincipalNamesPrior
+|*Type*         |string
+|===========================================================================
+
+[eduPersonNickname]]
+eduPersonNickname
+~~~~~~~~~~~~~~~~~~~~
+Person's nickname, or the informal name by which they are accustomed to be hailed.
+|===========================================================================
+|*Plural*       |nicknames
+|*Type*         |string
+|===========================================================================
+
+[eduPersonNickname]]
+eduPersonNickname
+~~~~~~~~~~~~~~~~~~~~
+Person's nickname, or the informal name by which they are accustomed to be hailed.
+|===========================================================================
+|*Plural*       |nicknames
+|*Type*         |string
+|===========================================================================
+
+[eduPersonNickname]]
+eduPersonNickname
+~~~~~~~~~~~~~~~~~~~~
+Person's nickname, or the informal name by which they are accustomed to be hailed.
+|===========================================================================
+|*Plural*       |nicknames
+|*Type*         |string
+|===========================================================================
+
+[eduPerson]]UniqueId
+eduPersonUniqueId
+~~~~~~~~~~~~~~~~~
+A long-lived, non re-assignable, omnidirectional identifier suitable for use as a principal identifier by authentication providers or as a unique external key by applications.
+|===========================================================================
+|*Type*         |string
+|===========================================================================
 
 [[emailAddress]]
 emailAddress
