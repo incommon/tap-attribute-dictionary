@@ -418,30 +418,22 @@ Each value of this multi-valued attribute represents an ePPN (eduPersonPrincipal
 |*Type*         |string
 |===========================================================================
 
-[eduPersonNickname]]
-eduPersonNickname
-~~~~~~~~~~~~~~~~~~~~
-Person's nickname, or the informal name by which they are accustomed to be hailed.
+[eduPersonScopedAffiliation]]
+eduPersonScopedAffiliation
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+Specifies the person's affiliation within a particular security domain in broad categories. The values consist of a left and right component separated by an "@" sign. The left component is one of the values from the eduPersonAffiliation closed enumeration.This right-hand side syntax of eduPersonScopedAffiliation intentionally matches that used for the right-hand side values for eduPersonPrincipalName. The "scope" portion MUST be the administrative domain to which the affiliation applies.
 |===========================================================================
-|*Plural*       |nicknames
+|*Plural*       |affiliations
 |*Type*         |string
 |===========================================================================
 
-[eduPersonNickname]]
-eduPersonNickname
+[eduPersonTargetedId]]
+eduPersonTargetedId
 ~~~~~~~~~~~~~~~~~~~~
-Person's nickname, or the informal name by which they are accustomed to be hailed.
-|===========================================================================
-|*Plural*       |nicknames
-|*Type*         |string
-|===========================================================================
+*NOTE*: eduPersonTargetedID is *DEPRECATED* and will be marked as obsolete in a future version of this specification. 
 
-[eduPersonNickname]]
-eduPersonNickname
-~~~~~~~~~~~~~~~~~~~~
-Person's nickname, or the informal name by which they are accustomed to be hailed.
+Its equivalent definition in SAML 2.0 has been replaced by a new specification for standard Subject Identifier attributes [https://docs.oasis-open.org/security/saml-subject-id-attr/v1.0/saml-subject-id-attr-v1.0.html], one of which ("urn:oasis:names:tc:SAML:attribute:pairwise-id") is a direct replacement for this identifier with a simpler syntax and safer comparison rules. Existing use of this attribute in SAML 1.1 or SAML 2.0 should be phased out in favor of the new Subject Identifier attributes."
 |===========================================================================
-|*Plural*       |nicknames
 |*Type*         |string
 |===========================================================================
 
