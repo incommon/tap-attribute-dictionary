@@ -6,7 +6,7 @@ TAP Attribute Dictionary
 {revision} {date}
 
 Copyright (C) 2021
-University Corporation for Advanced Internet Development, Inc.
+University Corporation for Advanced Internet Developmeduent, Inc.
 
 About the TAP Attribute Dictionary
 ----------------------------------
@@ -328,6 +328,8 @@ Date of birth of the subject.
 |*Type*         |date
 |===========================================================================
 
+`
+
 [[eduPersonAffiliation]]
 eduPersonAffiliation
 ~~~~~~~~~~~~~~~~~~~~
@@ -336,6 +338,16 @@ Specifies the person's relationship(s) to the institution in broad categories su
 |*Plural*       |affiliations
 |*Type*         |string (closed enumeration: faculty, student, staff, alum, member, affiliate, employee, library-walk-in)
 |===========================================================================
+
+[eduPersonAffiliation]]
+eduPersonAffiliation
+~~~~~~~~~~~~~~~~~~~~
+Specifies the person's relationship(s) to the institution in broad categories such as student, faculty, staff, alum, etc.
+|===========================================================================
+|*Plural*       |affiliations
+|*Type*         |string (closed enumeration: faculty, student, staff, alum, member, affiliate, employee, library-walk-in)
+|===========================================================================
+
 
 `
 
