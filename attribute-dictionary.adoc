@@ -328,30 +328,25 @@ Date of birth of the subject.
 |*Type*         |date
 |===========================================================================
 
-`
-
 [[eduPersonAffiliation]]
 eduPersonAffiliation
 ~~~~~~~~~~~~~~~~~~~~
 Specifies the person's relationship(s) to the institution in broad categories such as student, faculty, staff, alum, etc.
 
- (closed enumeration: faculty, student, staff, alum, member, affiliate, employee, library-walk-in)
+(closed enumeration: faculty, student, staff, alum, member, affiliate, employee, library-walk-in)
 
-* *africanAmerican*
-* *alaskaNative*
-* *americanIndian*
-* *asian*
-* *hispanic*
-* *nativeHawaiian*
-* *other*
-* *pacificIslander*
-* *white*
+* *faculty*
+* *student*
+* *staff* 
+* *alum*
+* *member*
+* *affiliate*
+* *employee*
+* *library-walk-in*
 
 |===========================================================================
 |*Plural*       |affiliations
-|*Type*         |closedenumeration
-|===========================================================================
-
+|*Type*         |closed enumeration
 |===========================================================================
 
 [eduPersonAssurance]]
