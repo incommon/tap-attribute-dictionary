@@ -429,7 +429,7 @@ Specifies the person's affiliation within a particular security domain in broad 
 
 [eduPersonTargetedId]]
 eduPersonTargetedId
-~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
 *NOTE*: eduPersonTargetedID is *DEPRECATED* and will be marked as obsolete in a future version of this specification. 
 
 Its equivalent definition in SAML 2.0 has been replaced by a new specification for standard Subject Identifier attributes [https://docs.oasis-open.org/security/saml-subject-id-attr/v1.0/saml-subject-id-attr-v1.0.html], one of which ("urn:oasis:names:tc:SAML:attribute:pairwise-id") is a direct replacement for this identifier with a simpler syntax and safer comparison rules. Existing use of this attribute in SAML 1.1 or SAML 2.0 should be phased out in favor of the new Subject Identifier attributes."
