@@ -200,7 +200,7 @@ Attribute Dictionary Attributes
 -------------------------------
 
 [[address]]
-address
+=== address
 ~~~~~~~
 A physical or postal address.
 |===========================================================================
@@ -302,7 +302,7 @@ subsequently confirmed by the subject.
 |=========================
 
 [[assurance]]
-assurance
+=== assurance
 ~~~~~~~~~
 A URI that asserts compliance with specific standards for identity assurance.
 |===========================================================================
@@ -311,7 +311,7 @@ A URI that asserts compliance with specific standards for identity assurance.
 |===========================================================================
 
 [[citizenship]]
-citizenship
+=== citizenship
 ~~~~~~~~~~~
 Country of citizenship of the subject.
 |===========================================================================
