@@ -10,7 +10,7 @@ University Corporation for Advanced Internet Developmeduent, Inc.
 
 :toc:
 
-About the TAP Attribute Dictionary
+== About the TAP Attribute Dictionary
 ----------------------------------
 The TAP Attribute Dictionary defines a set of common attributes used across
 various components of the TAP portfolio. The authoritative Attribute Dictionary
@@ -22,7 +22,7 @@ A Representation of the Attribute Dictionary is typically bound to a _Protocol_,
 which defines the context in which the Representation is used. For example, the
 ID Match Protocol uses the JSON Representation of the Attribute Dictionary.
 
-About Attribute Dictionary Attributes
+=== About Attribute Dictionary Attributes
 -------------------------------------
 There are no required attributes from the perspective of the Attribute
 Dictionary. It is up to a given Protocol using the Attribute Dictionary to
