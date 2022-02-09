@@ -5,8 +5,10 @@ TAP Attribute Dictionary
 
 {revision} {date}
 
-Copyright (C) 2021
+Copyright (C) 2022
 University Corporation for Advanced Internet Developmeduent, Inc.
+
+:toc:
 
 About the TAP Attribute Dictionary
 ----------------------------------
