@@ -19,6 +19,30 @@ dateOfBirth
 
 eduPersonAffiliation
 
+eduPersonAssurance
+
+eduPersonEntitlement
+
+eduPersonNickname
+
+eduPersonOrcid
+
+eduPersonOrgDN
+
+eduPersonOrgUnitDN
+
+eduPersonPrimaryAffiliation
+
+eduPersonPrincipleName
+
+eduPersonPrincipleNamePrior
+
+eduPersonScopedAffiliation
+
+eduPersonTargetedID
+
+eduPersonUniqueID
+
 emailAddress
 ``emailAddress-address
 ``emailAddress-type
