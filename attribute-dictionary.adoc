@@ -199,8 +199,8 @@ but the specifics are left to the Representation.
 Attribute Dictionary Attributes
 -------------------------------
 
-[[address]]
-=== address
+=== [[address]]
+address
 ~~~~~~~
 A physical or postal address.
 |===========================================================================
