@@ -10,7 +10,7 @@ University Corporation for Advanced Internet Developmeduent, Inc.
 
 About the TAP Attribute Dictionary
 ----------------------------------
-The TAP Attribute Dictionary covers a set of information types common to identity and access management contexts. The Dictionary entries are limited to defining the semantics and recommending a base type for each attribute. The entries omit all the details that come with a specific protocol specification such as LDAP.  Those details are left to the formal specification documents for protocols and schema.
+The TAP Attribute Dictionary covers a set of information types common to identity and access management contexts. The Dictionary entries are limited to defining the semantics and recommending a base type for each attribute. The entries omit all the details that come with a protocol specification such as LDAP.  Those details are left to the formal specification documents for protocols and schema.
 
 About Attribute Dictionary Attributes
 -------------------------------------
