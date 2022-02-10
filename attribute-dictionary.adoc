@@ -1,7 +1,7 @@
 TAP Attribute Dictionary
 ========================
-:Date:     November 2021
-:Revision: v1.0.0
+:Date:     February 2022
+:Revision: v1.1.0
 
 {revision} {date}
 
@@ -10,13 +10,7 @@ University Corporation for Advanced Internet Developmeduent, Inc.
 
 About the TAP Attribute Dictionary
 ----------------------------------
-The TAP Attribute Dictionary covers a set of information types common to identity and access management contexts. The authoritative Attribute Dictionary entry style is abstract -- it is not tied to any particular representation. 
-
-
-
-A Representation of the Attribute Dictionary is typically bound to a _Protocol_,
-which defines the context in which the Representation is used. For example, the
-ID Match Protocol uses the JSON Representation of the Attribute Dictionary.
+The TAP Attribute Dictionary covers a set of information types common to identity and access management contexts. The Dictionary entries are limited to defining the semantics and recommending a base type for each attribute. The entries omit all the details that come with a specific protocol specification such as LDAP.  Those details are left to the formal specification documents for protocols and schema.
 
 About Attribute Dictionary Attributes
 -------------------------------------
