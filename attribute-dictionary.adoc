@@ -10,7 +10,7 @@ University Corporation for Advanced Internet Developmeduent, Inc.
 
 About the TAP Attribute Dictionary
 ----------------------------------
-The TAP Attribute Dictionary defines a set of information types common to identity and access management contexts. The authoritative Attribute Dictionary entry style is abstract -- it is not tied to any particular representation. 
+The TAP Attribute Dictionary covers a set of information types common to identity and access management contexts. The authoritative Attribute Dictionary entry style is abstract -- it is not tied to any particular representation. 
 
 
 
