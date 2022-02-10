@@ -10,11 +10,9 @@ University Corporation for Advanced Internet Developmeduent, Inc.
 
 About the TAP Attribute Dictionary
 ----------------------------------
-The TAP Attribute Dictionary defines a set of common attributes used across
-various components of the TAP portfolio. The authoritative Attribute Dictionary
-is abstract -- it is not bound to any particular representation. However, to be
-useful the Attribute Dictionary must then be mapped to a specific form, such as
-JSON. Such a mapping is called a _Representation_.
+The TAP Attribute Dictionary defines a set of information types common to identity and access management contexts. The authoritative Attribute Dictionary entry style is abstract -- it is not tied to any particular representation. 
+
+
 
 A Representation of the Attribute Dictionary is typically bound to a _Protocol_,
 which defines the context in which the Representation is used. For example, the
