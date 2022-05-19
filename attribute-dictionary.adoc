@@ -6,7 +6,7 @@ TAP Attribute Dictionary
 {revision} {date}
 
 Copyright (C) 2022
-University Corporation for Advanced Internet Developmeduent, Inc.
+University Corporation for Advanced Internet Development, Inc.
 
 About the TAP Attribute Dictionary
 ----------------------------------
